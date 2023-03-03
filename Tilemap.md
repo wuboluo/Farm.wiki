@@ -1,17 +1,17 @@
-### Template地图框架
+### 一、Template地图框架
 
 1. 创建正常的方形瓦片地图：**2D Object-Tilemap-Rectangular**
 2. 创建自定义地图层。人物处于 **Instance** 层，所以处于 **Instance** 以上的层都会被人物踩到脚下。以及用来绘碰撞关系的地图层：**Collision**
 3. 为每一层设置对应的 **Sorting Layer**，顺序保持一致
-4. 设置地图属性空节点：**Grid Properties**，在其下创建不同用途的瓦片地图（例如：用于种植、丢弃、NPC寻路等）。并设置 **Sorting Layer**：**Collision**
+4. 设置地图属性空节点：**Grid Properties**，在其下创建不同用途的瓦片地图（例如：用于种植、丢弃、NPC寻路等）。并设置 **Sorting Layer：Collision**
 5. 
 
-### 创建规则瓦片
+### 二、创建规则瓦片
 Project 界面右键：**Create-2D-Tiles-Rule Tile** <br>
 配置一组规则瓦片，根据不同方向设置此瓦片周围各方向是否可以衔接。其中四周均可衔接的中间部分可设置随机绘制（**Output-Fixed**）。如图： <br>
 ![image](https://user-images.githubusercontent.com/57084810/222686064-c82419cf-9048-4862-aeac-23bd99864a12.png) <br>
 
-### 绘制地图
+### 三、绘制地图
 #### 添加翻转工具到面板
 工具周围空白处右键，将右侧的翻转工具添加 <br>
 ![image](https://user-images.githubusercontent.com/57084810/222686682-bf359811-1384-4a43-a956-2d1156f2865c.png) <br>
@@ -24,11 +24,21 @@ Project 界面右键：**Create-2D-Tiles-Rule Tile** <br>
 2. 勾选下面两项，**点击选择**想要参与的瓦片图片就会被添加至随机列表
 ![image](https://user-images.githubusercontent.com/57084810/222687538-3952c840-0d37-409e-aa33-8998d038a24c.png)
 
-### 查看地图
+### 四、查看地图
 可查看某一层Tilemap，方便检查和绘制，避免绘制错地图层 <br>
 1. 选择 **Tilemap** <br>
 ![image](https://user-images.githubusercontent.com/57084810/222688818-26a0f8d8-064d-4f0a-88e2-9800e138475e.png) <br>
 2. 选择想要查看的层，其他层就会以灰色显示 <br>
 ![image](https://user-images.githubusercontent.com/57084810/222689105-dc24171c-ac58-4d9a-9e83-971d542eae16.png) <br>
 
+### 五、打包图集
+用于解决瓦片之间的空隙问题，如图： <br>
+![image](https://user-images.githubusercontent.com/57084810/222692243-9b59ce78-8d1a-4184-8a01-27826b1db4a3.png) <br>
+解决方案： <br>
+1. Project 界面右键：**Create-2D-Sprite Atlas** <br>
+这个图集可以将我们添加的所有图片素材打包成一张完整的图片，这样Unity在引用时，就会忽略其中的缝隙，把他紧密的安排在一起 <br>
+2. 将需要打包图集的资源/资源文件夹拖拽进创建的 **Atlas-ObjectsforPacking**
+3. 设置 **FilterMode：Point**，**Compression(压缩)：None**
+4. 如果图片边有被切割到其它图片的现象，就需要设置 **Padding：8**，增加间隔
+5. 点击 **Pack Preview**
 
