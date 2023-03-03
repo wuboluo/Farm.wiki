@@ -24,3 +24,11 @@ Project 界面右键：**Create-2D-Tiles-Rule Tile** <br>
 2. 勾选下面两项，**点击选择**想要参与的瓦片图片就会被添加至随机列表
 ![image](https://user-images.githubusercontent.com/57084810/222687538-3952c840-0d37-409e-aa33-8998d038a24c.png)
 
+### 查看地图
+可查看某一层Tilemap，方便检查和绘制，避免绘制错地图层 <br>
+1. 选择 **Tilemap** <br>
+![image](https://user-images.githubusercontent.com/57084810/222688818-26a0f8d8-064d-4f0a-88e2-9800e138475e.png) <br>
+2. 选择想要查看的层，其他层就会以灰色显示 <br>
+![image](https://user-images.githubusercontent.com/57084810/222689105-dc24171c-ac58-4d9a-9e83-971d542eae16.png) <br>
+
+
