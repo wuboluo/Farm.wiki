@@ -42,3 +42,14 @@ Project 界面右键：**Create-2D-Tiles-Rule Tile** <br>
 4. 如果图片边有被切割到其它图片的现象，就需要设置 **Padding：8**，增加间隔
 5. 点击 **Pack Preview**
 
+### 六、为障碍层添加碰撞体
+#### 添加碰撞组件
+添加 **TilemapCollider 2D** **Rigidbody 2D** **CompositeCollider 2D** 三个组件，并配置一下两项设置，这样绘制的碰撞体就会合成一个整体 <br>
+![image](https://user-images.githubusercontent.com/57084810/222698027-e625ad1a-ddb1-4199-a10d-19e914eb276a.png)
+#### 解决不贴合边的问题
+选择需要修改的图片，进入 **Sprite Editor**，选择 **Custom Physics Shape**，点击 **Generate**，拉拽图片中的顶点 <br>
+![image](https://user-images.githubusercontent.com/57084810/222698943-1ce20749-f8be-49a2-9062-4ad7f949d6d8.png) <br>
+![image](https://user-images.githubusercontent.com/57084810/222700154-f3b6af03-fa6b-4169-8ae5-c832f21ddf16.png)
+
+
+
