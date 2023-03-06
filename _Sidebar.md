@@ -1,5 +1,5 @@
-[Home](https://github.com/UnityTechnologies/open-project-1/wiki)  
-[Video materials](https://github.com/UnityTechnologies/open-project-1/wiki/Livestream-and-devlogs)
+[Home](https://github.com/wuboluo/Farm/wiki)  
+[Video materials](https://github.com/wuboluo/Farm/wiki/Player)
 
 ### Basics
 * [Game architecture overview](https://github.com/UnityTechnologies/open-project-1/wiki/Game-architecture-overview)
