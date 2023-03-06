@@ -12,4 +12,4 @@
 ![image](https://user-images.githubusercontent.com/57084810/223007340-e1938e2e-b20f-4419-b93a-58caca5ffbef.png) <br>
 在更换场景时，需要找到新场景中的 **边界Collider**，去更新给 **BoundingShape2D** 属性上 <br>
 **注意**：在运行时更新，需要先清除缓存，需要执行此代码 `CinemachineConfiner.InvalidatePathCache();`  <br>
-[详见Cinemachine代码手册](https://docs.unity3d.com/Packages/com.unity.cinemachine@2.8/api/Cinemachine.CinemachineConfiner.html)
+[详见 Cinemachine代码手册](https://docs.unity3d.com/Packages/com.unity.cinemachine@2.8/api/Cinemachine.CinemachineConfiner.html)
