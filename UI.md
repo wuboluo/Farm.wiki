@@ -22,7 +22,13 @@
 4，设置适应高度 `VerticalFit：PerferredSize` <br>
 ![image](https://user-images.githubusercontent.com/57084810/223360780-2697c049-d25d-4478-918b-9e90e6ca919c.png) <br>
 
+
+#### 布局内某个元素最小高度
+![image](https://user-images.githubusercontent.com/57084810/223372927-85c02cdc-fbb9-44e8-9e6b-d83473044a4b.png)
+
+
 #### 运行时刷新布局
+强制立即重新构建受计算影响的布局元素和子布局元素，[UnityAPI](https://docs.unity.cn/cn/2018.1/ScriptReference/UI.LayoutRebuilder.ForceRebuildLayoutImmediate.html) <br>
 `LayoutRebuilder.ForceRebuildLayoutImmediate(RectTransform layoutRoot)`
 
 ## 物品拖拽
