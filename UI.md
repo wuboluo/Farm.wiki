@@ -14,4 +14,14 @@
 添加 `LayoutElement` 组件并勾选 `IgnoreLayout` 选项，可以忽略父节点的 `LayoutGroup` 布局安排 <br>
 ![image](https://user-images.githubusercontent.com/57084810/223076167-ccb3205a-1acd-4e5b-a729-ae3d3bf42470.png)
 
+## 物品拖拽
+#### 制作思路：<br>
+创建一个新的 `Canvas`，其中包含一个空白的临时的 `Image`，用作在被拖拽时跟随鼠标显示。也就是说拖拽的只是一张图，并不是背包栏中的其中一项<br>
+1，`OnBeginDrag` 时，将被拖拽的图标赋值给这个临时的图，设置被拖拽的物品为选中状态<br>
+2，临时的图标跟随鼠标位置<br>
+3，通过 `EventSystem` 中提供的 `eventData.pointerCurrentRaycast.gameObject` 可以获得鼠标射线落在那个物体上，如果是在其他格子上，就可以实现交换位置<br>
+#### 注意：<br>
+1，临时的图和每个 `Slot` 格子子节点中的 **IconImage**、**Amount(TextTMP)** 和 **HighlightImage**，都需要取消勾选 `RaycastTarget`，以忽略射线检测，方便直接获取到父节点 `SlotUI` <br>
+2，**TextMeshPro** 的 `RaycastTarget` 属性在这个位置 <br>
+![image](https://user-images.githubusercontent.com/57084810/223333334-9256733a-554d-41e0-8412-4c08ba6587a5.png)
 
