@@ -10,9 +10,17 @@
 4. 编写脚本，根据美术总监的意见查找/替换场景文件中的值
 
 ## Layout
-#### LayoutElement
+#### 忽略布局影响
 添加 `LayoutElement` 组件并勾选 `IgnoreLayout` 选项，可以忽略父节点的 `LayoutGroup` 布局安排 <br>
 ![image](https://user-images.githubusercontent.com/57084810/223076167-ccb3205a-1acd-4e5b-a729-ae3d3bf42470.png)
+
+#### 自适应高度
+目标：实现物品描述提示，根据行数自适应背景框的高度，始终保持合适的高度 <br>
+1，添加 `VerticalLayoutGroup` 和 `ContentSizeFitter` 组件 <br>
+2，设置图片拉伸方式 `ImageType：Sliced` <br>
+3，控制内容（受布局影响的子节点）宽度 `ControlChildSize：Width=True` <br>
+4，设置适应高度 `VerticalFit：PerferredSize` <br>
+![image](https://user-images.githubusercontent.com/57084810/223360780-2697c049-d25d-4478-918b-9e90e6ca919c.png) <br>
 
 ## 物品拖拽
 #### 制作思路：<br>
