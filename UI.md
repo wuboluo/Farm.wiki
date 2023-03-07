@@ -19,7 +19,7 @@
 创建一个新的 `Canvas`，其中包含一个空白的临时的 `Image`，用作在被拖拽时跟随鼠标显示。也就是说拖拽的只是一张图，并不是背包栏中的其中一项<br>
 1，`OnBeginDrag` 时，将被拖拽的图标赋值给这个临时的图，设置被拖拽的物品为选中状态<br>
 2，临时的图标跟随鼠标位置<br>
-3，通过 `EventSystem` 中提供的 `eventData.pointerCurrentRaycast.gameObject` 可以获得鼠标射线落在哪个 **UI**物体上，如果是在其他格子上，就可以实现交换位置<br>
+3，通过 `EventSystem` 中提供的 `eventData.pointerCurrentRaycast.gameObject` 可以获得鼠标射线落在哪个 **UI物体** 上，如果是在其他格子上，就可以实现交换位置<br>
 #### 注意：<br>
 1，临时的图和每个 `Slot` 格子子节点中的 **IconImage**、**Amount(TextTMP)** 和 **HighlightImage**，都需要取消勾选 `RaycastTarget`，以忽略射线检测，方便直接获取到父节点 `SlotUI` <br>
 2，**TextMeshPro** 的 `RaycastTarget` 属性在这个位置 <br>
