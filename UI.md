@@ -22,6 +22,9 @@
 4，设置适应高度 `VerticalFit：PerferredSize` <br>
 ![image](https://user-images.githubusercontent.com/57084810/223360780-2697c049-d25d-4478-918b-9e90e6ca919c.png) <br>
 
+#### 运行时刷新布局
+`LayoutRebuilder.ForceRebuildLayoutImmediate(RectTransform layoutRoot)`
+
 ## 物品拖拽
 #### 制作思路<br>
 创建一个新的 `Canvas`，其中包含一个空白的临时的 `Image`，用作在被拖拽时跟随鼠标显示。也就是说拖拽的只是一张图，并不是背包栏中的其中一项<br>
