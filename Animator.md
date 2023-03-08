@@ -27,7 +27,7 @@
 
 #### 运行时切换 OverrideController
 ![image](https://user-images.githubusercontent.com/57084810/223638874-de2dec36-a916-4ee6-b280-bb4df2e677da.png)
-* AnimatorOverride.OnItemSelectedEvent()
-点击时，判断是否选择了物品，如果选择了就判断物品类型并显示对应的世界图标，切换对应的那组动画
-* AnimatorOverride.SwitchAnimator()
-根据传入的物品类型，遍历配置好的身体各个部分对应各种类型物品相应的动画，当存在与传入的物品类型一致的，全身更换
+* **AnimatorOverride.OnItemSelectedEvent()** <br>
+点击时，判断是否选择了物品，如果选择了就判断物品类型并显示对应的世界图标，切换对应的那组动画 <br>
+* **AnimatorOverride.SwitchAnimator()** <br>
+根据传入的物品类型，遍历配置好的身体各个部分对应各种类型物品相应的动画，当存在与传入的物品类型一致的，全身更换 <br>
