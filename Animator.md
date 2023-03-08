@@ -1,10 +1,9 @@
 ## 创建四方向动画
 #### 动画树
 **目的：实现四方向动画切换** <br>
-1，**CreateState - FromNewBlendTree** <br>
-2，创建两个变量 **InputX** **InputY** 用来记录键盘输入 <br>
+**创建：CreateState - FromNewBlendTree** <br>
+创建两个变量 **InputX** **InputY** 用来记录键盘输入 <br>
 ![image](https://user-images.githubusercontent.com/57084810/223601663-7bc8e348-9638-496d-874a-f868a9465bb8.png) <br>
-3，设置如下图 <br>
 ![image](https://user-images.githubusercontent.com/57084810/223603749-479116fb-b067-42ff-9f08-de33032b602f.png)
 
 #### 动画树切换
@@ -17,3 +16,9 @@
 ![image](https://user-images.githubusercontent.com/57084810/223606281-4f3a2dca-6e42-40b5-8d1c-d64db8bcfe17.png) <br>
 ![image](https://user-images.githubusercontent.com/57084810/223606034-f4e1a1b8-2ad7-4588-b5ab-76e7b23920ed.png) <br>
 ![image](https://user-images.githubusercontent.com/57084810/223606186-fc721cee-f3da-4498-a936-9850da314f35.png) <br>
+
+#### AnimatorOverrideController
+**目的：不改变基本的 Animator结构，创建更多的变体。例如，在四方向时使用工具的动画，就是复用移动的 Animator结构，只需要更换对应的动画即可**  <br>
+[UnityAPI - AnimatorOverrideController](https://docs.unity3d.com/ScriptReference/AnimatorOverrideController.html) <br>
+**创建：Create - Animator Override Controller** <br>
+![image](https://user-images.githubusercontent.com/57084810/223608212-d8036ad7-013a-456f-9d28-c5a4154b47d1.png)
