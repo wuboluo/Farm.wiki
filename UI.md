@@ -42,3 +42,6 @@
 2，**TextMeshPro** 的 `RaycastTarget` 属性在这个位置 <br>
 ![image](https://user-images.githubusercontent.com/57084810/223333334-9256733a-554d-41e0-8412-4c08ba6587a5.png)
 
+## UI-Button透明部分不可点击
+将此图片设置为 **Read/Write：true** <br>
+![image](https://user-images.githubusercontent.com/57084810/223947800-a7e08b2d-6725-4a22-bb3c-4b5c1f3b3425.png)
