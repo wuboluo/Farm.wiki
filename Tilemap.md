@@ -13,6 +13,7 @@
 1，绘制 **Collision** 层碰撞 <br>
 2，添加 **Bounds** 设置摄像机边界 <br>
 3，创建 **ItemParent** 并设置 **Tag** <br>
+4，设置用于场景切换的出入口 **Teleport** <br>
 
 ## 创建规则瓦片
 Project 界面右键：**Create-2D-Tiles-Rule Tile** <br>
