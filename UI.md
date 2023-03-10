@@ -45,3 +45,8 @@
 ## UI-Button透明部分不可点击
 将此图片设置为 **Read/Write：true** <br>
 ![image](https://user-images.githubusercontent.com/57084810/223947800-a7e08b2d-6725-4a22-bb3c-4b5c1f3b3425.png)
+
+## Canvas Group
+![image](https://user-images.githubusercontent.com/57084810/224237454-3b9d5b22-d17e-48bf-8a9e-ff04749b2402.png) <br>
+取消勾选此项，可以不影响鼠标点击
+
