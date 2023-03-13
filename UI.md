@@ -50,3 +50,5 @@
 ![image](https://user-images.githubusercontent.com/57084810/224237454-3b9d5b22-d17e-48bf-8a9e-ff04749b2402.png) <br>
 取消勾选此项，可以不影响鼠标点击
 
+## 是否在和UI互动
+`EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()`
